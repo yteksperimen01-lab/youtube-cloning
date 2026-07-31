@@ -37,7 +37,10 @@ different look, different palette, different voice register, and a different con
 | 3 | [`brand/character-bible.md`](brand/character-bible.md) | Indigo's locked design + the master consistency prompt |
 | 4 | [`format/script-template.md`](format/script-template.md) | The template and the eight writing rules |
 | 5 | [`format/hook-library.md`](format/hook-library.md) | 40 opening structures across 7 patterns |
-| 6 | [`scripts/batch-01.md`](scripts/batch-01.md) | **30 finished scripts** — ~6 weeks of uploads |
+| 6 | [`scripts/batch-01.md`](scripts/batch-01.md) | **30 scripts** (IND-001–030) — the original batch |
+| 6b | [`scripts/batch-02.md`](scripts/batch-02.md) | **20 scripts** (IND-031–050) — Days 6–14 |
+| 6c | [`scripts/batch-03.md`](scripts/batch-03.md) | **20 scripts** (IND-051–070) — Days 15–23 |
+| 6d | [`scripts/batch-04.md`](scripts/batch-04.md) | **20 scripts** (IND-071–090) — Days 23–30 |
 | 7 | [`production/pipeline.md`](production/pipeline.md) | Stage 0 asset library → publish, ~60–90 min/video |
 | 8 | [`production/caption-style.md`](production/caption-style.md) | Exact caption preset |
 | 9 | [`production/publishing-checklist.md`](production/publishing-checklist.md) | Pre-flight QA |
