@@ -1,7 +1,7 @@
 # INDIGO — YouTube Shorts Channel Kit
 
-A complete, production-ready channel system: brand, character, format mechanics, 30 written
-scripts, and the pipeline to ship them.
+A complete, production-ready channel system: brand, character, format mechanics, 90 written
+scripts, full Stage 0 asset kit, and the pipeline to ship them.
 
 **Channel:** Indigo · `@IndigoKnows`
 **Premise:** *I tell you things you'll repeat at dinner.*
@@ -44,8 +44,13 @@ different look, different palette, different voice register, and a different con
 | 7 | [`production/pipeline.md`](production/pipeline.md) | Stage 0 asset library → publish, ~60–90 min/video |
 | 8 | [`production/caption-style.md`](production/caption-style.md) | Exact caption preset |
 | 9 | [`production/publishing-checklist.md`](production/publishing-checklist.md) | Pre-flight QA |
-| 10 | [`content-system/content-pillars.md`](content-system/content-pillars.md) | Six pillars, target mix, excluded topics |
-| 11 | [`content-system/30-60-90-plan.md`](content-system/30-60-90-plan.md) | Launch plan, metrics, failure modes |
+| 10 | [`production/stage-0-guide.md`](production/stage-0-guide.md) | Stage 0 execution: master prompts, expressions, avatar, banner, doodle kit |
+| 11 | [`production/channel-setup.md`](production/channel-setup.md) | YouTube channel config: About text, description template, playlists, settings |
+| 12 | [`production/first-10-metadata.md`](production/first-10-metadata.md) | Titles, descriptions, and sources for the first 10 publish-order videos |
+| 13 | [`production/video-tracker.md`](production/video-tracker.md) | Production tracker for all 90 videos through pipeline stages |
+| 14 | [`content-system/content-pillars.md`](content-system/content-pillars.md) | Six pillars, target mix, excluded topics |
+| 15 | [`content-system/30-60-90-plan.md`](content-system/30-60-90-plan.md) | Launch plan, metrics, failure modes |
+| 16 | [`content-system/roadmap-30day.md`](content-system/roadmap-30day.md) | 30-day schedule: 90 videos mapped to slots with IND references |
 
 ---
 
